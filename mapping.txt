@@ -1,0 +1,473 @@
+code; name
+rsp009;asthma
+rsp012;respiratory failure, insufficiency, arrest
+inj034;complication of genitourinary device, implant or graft, initial encounter
+inj033;complication of cardiovascular device, implant or graft, initial encounter
+gen004;urinary tract infections
+inj006;fracture of the neck of the femur (hip), initial encounter
+inj022;poisoning by drugs, initial encounter
+nvs002;encephalitis
+mus038;low back pain
+inf002;septicemia
+rsp002;pneumonia (except that caused by tuberculosis)
+end003;diabetes mellitus with complication
+dig022;noninfectious gastroenteritis
+gen002;acute and unspecified renal failure
+cir011;coronary atherosclerosis and other heart disease
+neo022;respiratory cancers
+nvs020;other nervous system disorders (neither hereditary nor degenerative)
+gen003;chronic kidney disease
+nvs011;neurocognitive disorders
+inj042;fracture of lower limb (except hip), subsequent encounter
+inj046;spinal cord injury (sci), subsequent encounter
+sym016;other general signs and symptoms
+inj008;traumatic brain injury (tbi), concussion, initial encounter
+dig008;other specified and unspecified disorders of stomach and duodenum
+inj005;fracture of the lower limb (except hip), initial encounter
+nvs019;nervous system pain and pain syndromes
+gen018;inflammatory diseases of female pelvic organs
+mbd004;other specified and unspecified mood disorders
+skn001;skin and subcutaneous tissue infections
+cir019;heart failure
+mus009;tendon and synovial disorders
+cir027;arterial dissections
+nvs012;transient cerebral ischemia
+mbd003;bipolar and related disorders
+nvs009;epilepsy, convulsions
+neo070;secondary malignancies
+cir017;cardiac dysrhythmias
+dig012;intestinal obstruction and ileus
+bld004;acute posthemorrhagic anemia
+neo017;gastrointestinal cancers - liver
+cir036;postthrombotic syndrome and venous insufficiency/hypertension
+inf012;covid-19
+end011;fluid and electrolyte disorders
+cir013;acute pulmonary embolism
+cir008;hypertension with complications and secondary hypertension
+cir018;cardiac arrest and ventricular fibrillation
+dig017;biliary tract disease
+end016;other specified and unspecified nutritional and metabolic disorders
+dig013;diverticulosis and diverticulitis
+cir001;chronic rheumatic heart disease
+rsp008;chronic obstructive pulmonary disease and bronchiectasis
+neo071;malignant neoplasm, unspecified
+dig025;other specified and unspecified gastrointestinal disorders
+mbd017;alcohol-related disorders
+dig019;other specified and unspecified liver disease
+mbd001;schizophrenia spectrum and other psychotic disorders
+gen006;other specified and unspecified diseases of kidney and ureters
+rsp016;other specified and unspecified lower respiratory disease
+inj004;fracture of the upper limb, initial encounter
+cir016;conduction disorders
+dig018;hepatic failure
+rsp010;aspiration pneumonitis
+mbd014;neurodevelopmental disorders
+end013;pituitary disorders
+cir020;cerebral infarction
+rsp011;pleurisy, pleural effusion and pulmonary collapse
+neo012;gastrointestinal cancers - esophagus
+inf007;hepatitis
+inj030;drug induced or toxic related condition
+cir021;acute hemorrhagic cerebrovascular disease
+inj010;internal organ injury, initial encounter
+cir033;acute phlebitis, thrombophlebitis and thromboembolism
+cir009;acute myocardial infarction
+eye005;retinal and vitreous conditions
+mus024;systemic lupus erythematosus and connective tissue disorders
+cir012;nonspecific chest pain
+end001;thyroid disorders
+mbd022;hallucinogen-related disorders
+mbd021;stimulant-related disorders
+mbd018;opioid-related disorders
+prg028;other specified complications in pregnancy
+mbd026;mental and substance use disorders in remission
+mbd019;cannabis-related disorders
+mbd023;inhalant-related disorders
+mbd020;sedative-related disorders
+neo043;urinary system cancers - bladder
+sym013;respiratory signs and symptoms
+dig001;intestinal infection
+gen012;hyperplasia of prostate
+cir026;peripheral and visceral vascular disease
+neo015;gastrointestinal cancers - colorectal
+cir031;hypotension
+dig004;esophageal disorders
+neo073;benign neoplasms
+dig024;postprocedural or postoperative digestive system complication
+dig002;disorders of teeth and gingiva
+end008;malnutrition
+cir015;other and ill-defined heart disease
+bld006;coagulation and hemorrhagic disorders
+dig020;pancreatic disorders (excluding diabetes)
+mbd012;suicidal ideation/attempt/intentional self-harm
+rsp005;acute bronchitis
+dig009;appendicitis and other appendiceal conditions
+gen001;nephritis, nephrosis, renal sclerosis
+inj009;spinal cord injury (sci), initial encounter
+skn004;non-pressure ulcer of skin
+end015;other specified and unspecified endocrine disorders
+inj037;complication of other surgical or medical care, injury, initial encounter
+sym010;nervous system signs and symptoms
+pnl012;neonatal digestive and feeding disorders
+mus014;pathological fracture, initial encounter
+prg011;early or threatened labor
+mal001;cardiac and circulatory congenital anomalies
+mus025;other specified connective tissue disease
+prg014;polyhydramnios and other problems of amniotic cavity
+inj003;fracture of torso, initial encounter
+prg024;malposition, disproportion or other labor complications
+skn003;pressure ulcer of skin
+bld005;sickle cell trait/anemia
+inj016;injury to blood vessels, initial encounter
+inj019;burn and corrosion, initial encounter
+end009;obesity
+prg026;ob-related trauma to perineum and vulva
+mus033;gout
+prg016;previous c-section
+sym001;syncope
+skn005;contact dermatitis
+rsp017;postprocedural or postoperative respiratory system complication
+neo074;conditions due to neoplasm or the treatment of neoplasm
+fac010;other aftercare encounter
+bld001;nutritional anemia
+dig006;gastrointestinal and biliary perforation
+inj002;fracture of the spine and back, initial encounter
+mus026;muscle disorders
+mus006;osteoarthritis
+inj017;superficial injury, contusion, initial encounter
+neo066;malignant neuroendocrine tumors
+mus001;infective arthritis
+prg022;prolonged pregnancy
+sym005;dysphagia
+mus002;osteomyelitis
+cir004;endocarditis and endocardial disease
+gen026;postprocedural or postoperative genitourinary system complication
+prg029;uncomplicated pregnancy, delivery or puerperium
+inj031;allergic reactions
+cir003;nonrheumatic and unspecified valve disorders
+cir038;postprocedural or postoperative circulatory system complication
+mal006;cleft lip or palate
+inf006;hiv infection
+inj020;effect of foreign body entering opening, initial encounter
+sym017;abnormal findings without diagnosis
+inj035;complication of internal orthopedic device or implant, initial encounter
+prg018;maternal care related to disorders of the placenta and placental implantation
+prg017;maternal care for abnormality of pelvic organs
+prg013;maternal care related to fetal conditions
+prg005;ectopic pregnancy and complications of ectopic pregnancy
+rsp014;pneumothorax
+prg012;multiple gestation
+sym012;circulatory signs and symptoms
+prg021;maternal intrauterine infection
+end002;diabetes mellitus without complication
+mal008;musculoskeletal congenital conditions
+inj021;effect of other external causes, initial encounter
+nvs013;coma, stupor, and brain damage
+prg027;complications specified during the puerperium
+dig021;gastrointestinal hemorrhage
+nvs010;headache, including migraine
+prg003;spontaneous abortion and complications of spontaneous abortion
+inf001;tuberculosis
+sym004;nausea and vomiting
+inf009;parasitic, other specified and unspecified infections
+mus010;musculoskeletal pain, not low back pain
+neo058;non-hodgkin lymphoma
+gen025;other specified female genital disorders
+pnl007;hemolytic jaundice and perinatal jaundice
+mbd025;other specified substance-related disorders
+dig007;gastritis and duodenitis
+dig010;abdominal hernia
+mus011;spondylopathies/spondyloarthropathy (including infective)
+inj040;fracture of torso, subsequent encounter
+mbd007;trauma- and stressor-related disorders
+inj026;other specified injury
+fac003;encounter for observation and examination for conditions ruled out (excludes infectious disease, neoplasm, mental disorders)
+mbd002;depressive disorders
+cir023;occlusion or stenosis of precerebral or cerebral arteries without infarction
+dig015;anal and rectal conditions
+end007;nutritional deficiencies
+bld003;aplastic anemia
+sym003;shock
+mbd005;anxiety and fear-related disorders
+skn006;postprocedural or postoperative skin complication
+neo068;myelodysplastic syndrome (mds)
+sym006;abdominal pain and other digestive/abdomen signs and symptoms
+mbd009;personality disorders
+dig011;regional enteritis and ulcerative colitis
+cir006;pericarditis and pericardial disease
+mus037;postprocedural or postoperative musculoskeletal system complication
+mus016;stress fracture, initial encounter
+inj012;open wounds to limbs, initial encounter
+bld010;other specified and unspecified hematologic conditions
+neo030;breast cancer - all other types
+dig016;peritonitis and intra-abdominal abscess
+gen009;hematuria
+gen017;nonmalignant breast conditions
+sym007;malaise and fatigue
+dig005;gastroduodenal ulcer
+neo065;multiple myeloma
+cir030;aortic and peripheral arterial embolism or thrombosis
+gen023;menopausal disorders
+cir002;acute rheumatic heart disease
+gen013;inflammatory conditions of male genital organs
+prg015;obstetric history affecting care in pregnancy
+dig003;diseases of mouth, excluding dental
+sym002;fever
+sym015;general sensation/perception signs and symptoms
+mbd006;obsessive-compulsive and related disorders
+inf008;viral infection
+nvs015;polyneuropathies
+neo064;leukemia - all other types
+nvs004;parkinson`s disease
+neo051;endocrine system cancers - pancreas
+rsp013;lung disease due to external agents
+cir029;aortic, peripheral, and visceral artery aneurysms
+mus030;aseptic necrosis and osteonecrosis
+gen020;prolapse of female genital organs
+cir039;other specified diseases of veins and lymphatics
+mbd008;disruptive, impulse-control and conduct disorders
+skn002;other specified inflammatory condition of skin
+gen022;benign ovarian cyst
+nvs005;multiple sclerosis
+mus013;osteoporosis
+neo025;skin cancers - melanoma
+nvs017;nerve and nerve root disorders
+neo048;nervous system cancers - brain
+neo045;urinary system cancers - kidney
+ear003;diseases of inner ear and related conditions
+inj036;complication of transplanted organs or tissue, initial encounter
+neo013;gastrointestinal cancers - stomach
+gen007;other specified and unspecified diseases of bladder and urethra
+gen021;menstrual disorders
+mus017;stress fracture, subsequent encounter
+dig014;hemorrhoids
+nvs008;paralysis (other than cerebral palsy)
+neo060;leukemia - acute myeloid leukemia (aml)
+inj023;toxic effects, initial encounter
+dig023;noninfectious hepatitis
+mal002;digestive congenital anomalies
+nvs006;other nervous system disorders (often hereditary or degenerative)
+cir025;sequela of cerebral infarction and other cerebrovascular disease
+cir022;sequela of hemorrhagic cerebrovascular disease
+inj043;fracture of the neck of the femur (hip), subsequent encounter
+inj045;traumatic brain injury (tbi), concussion, subsequent encounter
+inj072;complication of other surgical or medical care, injury, subsequent encounter
+inj047;internal organ injury, subsequent encounter
+inj039;fracture of the spine and back, subsequent encounter
+inj071;complication of internal orthopedic device or implant, subsequent encounter
+nvs022;sequela of specified nervous system conditions
+nvs007;cerebral palsy
+inj041;fracture of the upper limb, subsequent encounter
+inj070;complication of genitourinary device, implant or graft, subsequent encounter
+neo033;female reproductive system cancers - ovary
+mus023;acquired deformities (excluding foot)
+neo056;endocrine system cancers - all other types
+prg004;induced abortion and complications of termination of pregnancy
+inj056;burns and corrosion, subsequent encounter
+cir034;chronic phlebitis, thrombophlebitis and thromboembolism
+bld007;diseases of white blood cells
+neo039;male reproductive system cancers - prostate
+gen016;other specified male genital disorders
+neo035;female reproductive system cancers - endometrium
+mal007;respiratory congenital malformations
+pnl006;respiratory perinatal condition
+inj001;fracture of head and neck, initial encounter
+neo049;nervous system cancers - all other types
+nvs018;myopathies
+neo072;neoplasms of unspecified nature or uncertain behavior
+inj051;amputation of a limb, subsequent encounter
+nvs021;postprocedural or postoperative nervous system complication
+inf004;fungal infections
+mus007;other specified joint disorders
+neo069;cancer of other sites
+cir024;other and ill-defined cerebrovascular disease
+inj011;open wounds of head and neck, initial encounter
+mus029;disorders of jaw
+inj013;open wounds of trunk, initial encounter
+mus003;rheumatoid arthritis and related disease
+neo024;sarcoma
+rsp007;other specified and unspecified upper respiratory disease
+neo038;female reproductive system cancers - all other types
+eye002;cataract and other lens disorders
+neo062;leukemia - chronic myeloid leukemia (cml)
+fac004;encounter for prophylactic or other procedures
+mus015;pathological fracture, subsequent encounter
+inj024;sprains and strains, initial encounter
+ear006;other specified and unspecified disorders of the ear
+inj007;dislocations, initial encounter
+neo050;endocrine system cancers - thyroid
+neo018;gastrointestinal cancers - bile duct
+cir035;varicose veins of lower extremity
+cir028;gangrene
+neo031;female reproductive system cancers - uterus
+rsp004;acute and chronic tonsillitis
+mal003;genitourinary congenital anomalies
+inf010;sexually transmitted infections (excluding hiv and hepatitis)
+fac006;encounter for antineoplastic therapies
+pnl013;other specified and unspecified perinatal conditions
+skn007;other specified and unspecified skin disorders
+rsp003;influenza
+ear002;diseases of middle ear and mastoid (except otitis media)
+nvs001;meningitis
+rsp006;other specified upper respiratory infections
+mus028;other specified bone disease and musculoskeletal deformities
+prg006;molar pregnancy and other abnormal products of conception
+prg007;complications following ectopic and/or molar pregnancy
+eye003;glaucoma
+mbd013;miscellaneous mental and behavioral disorders/conditions
+neo002;head and neck cancers - lip and oral cavity
+inj025;injury to nerves, muscles and tendons, initial encounter
+sym008;symptoms of mental and substance use conditions
+nvs016;sleep wake disorders
+neo016;gastrointestinal cancers - anus
+inj032;maltreatment/abuse
+cir007;essential hypertension
+fac008;neoplasm-related encounters
+cir005;myocarditis and cardiomyopathy
+sym014;skin/subcutaneous signs and symptoms
+neo021;gastrointestinal cancers - all other types
+gen005;calculus of urinary tract
+neo057;hodgkin lymphoma
+neo027;skin cancers - squamous cell carcinoma
+neo005;head and neck cancers - nasopharyngeal
+cir014;pulmonary heart disease
+mbd011;somatic disorders
+gen008;urinary incontinence
+prg009;early, first or unspecified trimester hemorrhage
+bld008;immunity disorders
+pnl009;perinatal infections
+neo023;bone cancer
+inf005;foodborne intoxications
+neo059;leukemia - acute lymphoblastic leukemia (all)
+inj014;amputation of a limb, initial encounter
+gen019;endometriosis
+eye008;oculofacial plastics and orbital conditions
+inj050;open wounds of trunk, subsequent encounter
+neo032;female reproductive system cancers - cervix
+sym011;genitourinary signs and symptoms
+bld002;hemolytic anemia
+rsp001;sinusitis
+prg010;hemorrhage after first trimester
+neo003;head and neck cancers - throat
+inj027;other unspecified injury
+cir032;other specified and unspecified circulatory disease
+neo061;leukemia - chronic lymphocytic leukemia (cll)
+neo014;gastrointestinal cancers - small intestine
+pnl005;respiratory distress syndrome
+inf003;bacterial infections
+neo009;head and neck cancers - tonsils
+neo019;gastrointestinal cancers - gallbladder
+eye006;neuro-ophthalmology
+mus034;crystal arthropathies (excluding gout)
+neo020;gastrointestinal cancers - peritoneum
+neo044;urinary system cancers - ureter and renal pelvis
+neo036;female reproductive system cancers - vulva
+end010;disorders of lipid metabolism
+eye012;other specified eye disorders
+nvs014;cns abscess
+mal004;nervous system congenital anomalies
+end014;postprocedural or postoperative endocrine or metabolic complication
+neo034;female reproductive system cancers - fallopian tube
+neo067;mesothelioma
+eye010;blindness and vision defects
+inj061;sprains and strains, subsequent encounter
+gen014;erectile dysfunction
+cir010;complications of acute myocardial infarction
+inj059;poisoning by drugs, subsequent encounter
+mus021;acquired foot deformities
+inj054;superficial injury, contusion, subsequent encounter
+ear001;otitis media
+inj018;crushing injury, initial encounter
+eye001;cornea and external disease
+mus022;scoliosis and other postural dorsopathic deformities
+inj060;toxic effects, subsequent encounter
+gen011;vesicoureteral reflux
+neo041;male reproductive system cancers - penis
+inj062;injury to nerves, muscles and tendons, subsequent encounter
+neo010;head and neck cancers - all other types
+pnl011;hemorrhagic and hematologic disorders of newborn
+fac025;other specified status
+neo046;urinary system cancers - urethra
+neo011;cardiac cancers
+mal010;other specified and unspecified congenital anomalies
+fac009;implant, device or graft related encounter
+mus018;atypical fracture, initial encounter
+neo004;head and neck cancers - salivary gland
+pnl004;neonatal cerebral disorders
+neo063;leukemia - hairy cell
+inj073;injury, sequela
+mbd010;feeding and eating disorders
+xxx000;unacceptable pdx
+mal009;chromosomal abnormalities
+fac013;contraceptive and procreative management
+neo006;head and neck cancers - hypopharyngeal
+inj038;fracture of head and neck, subsequent encounter
+neo008;head and neck cancers - laryngeal
+neo052;endocrine system cancers - thymus
+eye004;uveitis and ocular inflammation
+nvs003;other specified cns infection and poliomyelitis
+pnl014;neonatal abstinence syndrome
+inj069;complication of cardiovascular device, implant or graft, subsequent encounter
+neo029;breast cancer - ductal carcinoma in situ (dcis)
+neo028;skin cancers - all other types
+neo037;female reproductive system cancers - vagina
+neo001;head and neck cancers - eye
+pnl010;newborn affected by maternal conditions or complications of labor/delivery
+neo007;head and neck cancers - pharyngeal
+bld009;postprocedural or postoperative complications of the spleen
+inf011;sequela of specified infectious disease conditions
+mus032;neurogenic/neuropathic arthropathy
+eye007;strabismus
+neo040;male reproductive system cancers - testis
+mus031;traumatic arthropathy
+mus008;immune-mediated/reactive arthropathies
+inj044;dislocations, subsequent encounter
+inj057;effect of foreign body entering opening, subsequent encounter
+mus027;musculoskeletal abscess
+neo047;urinary system cancers - all other types
+inj076;complication, sequela
+mus004;juvenile arthritis
+neo053;endocrine system cancers - adrenocortical
+end012;cystic fibrosis
+fac012;other specified encounters and counseling
+rsp015;mediastinal disorders
+inj055;crushing injury, subsequent encounter
+inj049;open wounds to limbs, subsequent encounter
+fac016;exposure, encounters, screening or contact with infectious disease
+mus020;pathological, stress and atypical fractures, sequela
+mus012;biomechanical lesions
+ear004;hearing loss
+inj063;other specified injury, subsequent encounter
+mal005;congenital malformations of eye, ear, face, neck
+gen010;proteinuria
+pnl003;neonatal acidemia and hypoxia
+fac014;medical examination/evaluation
+eye011;postprocedural or postoperative eye complication
+mbd027;suicide attempt/intentional self-harm, subsequent encounter
+neo026;skin cancers - basal cell carcinoma
+inj064;other unspecified injuries, subsequent encounter
+mus036;autoinflammatory syndromes
+ear005;postprocedural or postoperative ear and/or mastoid process complication
+inj067;allergic reactions, subsequent encounter
+inj028;adverse effects of drugs and medicaments, initial encounter
+prg025;anesthesia complications during pregnancy
+inj068;maltreatment/abuse, subsequent encounter
+neo042;male reproductive system cancers - all other types
+prg001;antenatal screening
+fac022;acquired absence of limb or organ
+gen024;female infertility
+pnl015;fetal alcohol syndrome
+eye009;refractive error
+neo055;endocrine system cancers - pituitary gland
+fac007;encounter for mental health conditions
+mbd034;mental and substance use disorders, sequela
+fac020;lifestyle/life management factors
+inj075;poisoning/toxic effect/adverse effects/underdosing, sequela
+inj048;open wounds of head and neck, subsequent encounter
+inj053;injury to blood vessels, subsequent encounter
+mus019;atypical fracture, subsequent encounter
+mus005;other specified chronic arthropathy
+inj015;amputation of other body parts, initial encounter
+neo054;endocrine system cancers - parathyroid
+mus035;osteomalacia
+inj058;effect of other external causes, subsequent encounter
